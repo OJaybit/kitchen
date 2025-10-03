@@ -1,0 +1,484 @@
+// <uniquifier>: Use a unique and descriptive class name
+// <weight>: Use a value from 100 to 900
+
+.inter-uniquifier {
+  font-family: "Inter", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.gabriela-regular {
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  .poppins-extralight {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+  }
+  
+
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    list-style: none;
+    outline: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+:root{
+    --color-primary:#102C57;
+    --color-variant:#f1b579;
+    --color-variant-2:#f1b579;
+    --color-variant-1:#f1b579;
+--color-white:#fff;
+--color-text-1:#4a4a4a;
+--color-text-2:#555555;
+--container-width-lg:80%;
+--container-heght-lg:90%;
+}
+
+body{
+  font-family: "inter", sans-serif;
+  color: #000000;
+  background-color: white;
+  font-size: 0.9rem;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (max-width:1024px){
+  body{
+    background: transparent;
+  }
+  .header{
+    width: 100vw;
+  }
+  
+}
+
+h1,h2{
+  font-weight: bold;
+}
+h4,h5,h6::after{font-weight: 400;}
+
+h1{
+  font-size: 3.875rem;
+}
+h2{
+  font-size: 3.75rem;
+}
+h4{
+  font-size:3rem;
+}
+
+p{
+  font-size: 1.635rem;
+  font-weight: 200px;
+}
+button{
+  cursor: pointer;
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: 30px;
+}
+
+img{
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+/* header */
+header{
+  /* width: 100vw; */
+  height: 50rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  gap: 2rem;
+  background-color: var(--color-variant-1);
+
+}
+/* @media (max-width: 768px){
+  header{
+    height: auto;
+    padding: 2rem 1rem;
+    gap: 1rem;
+
+  }
+header.text, header.image{
+  width: 100%;
+  text-align: center;
+}
+ header.image{
+  display: flex;
+  justify-content: center;
+ }
+} */
+
+.container{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+} 
+
+nav{
+  background-color: transparent;
+  width: 100%;
+  height: 8rem;
+}
+.nav-container{
+  height: 100%;
+  display: flex;
+align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo{
+  width: 7rem;
+  height:  7rem;
+  }
+  
+  
+  .nav_links{
+      display: flex;
+      align-items: center;
+      gap: 3.25rem;
+      justify-content: space-between;
+  
+  }
+
+  .nav_links a{
+    text-transform: capitalize;
+    color: black;
+
+    font-family: 'gabriola' , sans-serif;
+}
+
+.nav-button button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  color: var(white);
+  padding: 12px;
+  border: none;
+  border-radius: 2.5rem;
+  font-size: 1.25rem;
+
+}
+.nav-button{
+  width: 10rem;
+  display: flex;
+  flex-direction: column;
+position: relative;
+}
+
+.nav-call>img{
+
+  position: absolute;
+  right: 8rem;
+  top: 1rem;
+  width: 20px;
+  gap: 3rem;
+} 
+
+.icon-text-button{
+  font-family:'Poppins', sans-serif;
+  color: white;
+  }
+
+  .header-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 52.5625rem;
+margin-top: 4rem;  
+}
+
+  .left-side-header{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    }
+    .header-heading-text{
+        color: var(--color-text);
+        width: 48vw;
+    }
+    
+    .header-heading-text>span{
+    
+        
+        color: var(--color-primary);
+    }
+
+    .header-button{
+    width: 10rem;
+    aspect-ratio: 1/0.2;
+    font-size: 1.2rem;
+    text-transform: capitalize;
+    box-shadow:0rem 0.3rem 0.1rem rgb(76, 203, 106) ;
+    }
+
+    .right-sided-header {
+      display: flex;
+      height: 100%;
+      place-content: center;
+    }
+    .header_right_circle{
+      background-color: var(--color-primary);
+    width:29rem;
+    height: 30rem;
+      aspect-ratio: 1/1;
+      border-radius:100%;
+      margin-top: 3rem;
+      margin-left: 100px;
+      position: relative;
+  
+  }
+  .header_right_circle img{
+       position: absolute;
+       top: -49px;
+      right: 0.5rem;
+       height:32rem;
+       width: 450;
+       margin-top: 1rem;
+       padding-left: 15px;
+    }
+
+    /* popular category */
+
+    .popular_container{
+      display: flex;
+      flex-direction: column;
+    justify-content: center;
+    align-items: center;
+      margin-top: 4.0625rem;
+width: 100%;
+    gap: 4rem;
+    }
+    .popular_header{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: solid;
+      gap: 4rem;
+      
+  }
+
+  .popular_header h3 {
+  text-transform: capitalize;
+  color: #0d1f39;
+  }
+  .popular_header h2 {
+text-transform: capitalize;
+  }
+  .popular_categories{
+    display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+align-items: center;
+    gap: 1rem;
+  } 
+  .category_container{
+    width: 250px;
+    aspect-ratio: 1/1;
+     background-color: transparent;
+    border-radius: 20px;
+   justify-content: center;
+   align-items: center;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .category_img{
+    width: 120px;
+    aspect-ratio: 1/1;
+    border-radius: 100%;
+    margin-top: 18px;
+    
+}
+
+.category{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+}
+
+.category_text{
+  justify-content: center;
+  justify-items: center;
+}
+.category_text>h4{
+text-decoration: solid;
+text-transform: capitalize;
+
+
+}
+
+.category_text>h5{
+    font-size: 22px;
+    font-weight: 400px;
+color: var(--color-text);
+}
+
+/* SPECIAL DISHES */
+
+
+.special_dishes{
+  display: flex;
+  flex-direction: column;
+   gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.dish_header{
+  font-family: sans-serif;
+  font-size: 1.2rem;
+  gap: 1rem;
+}
+
+.dish_header>h6{
+  font-family: "Gabriela", serif;
+  font-size: 1.5rem;
+  color:#171730;
+  text-transform: uppercase;
+
+}
+
+.dish_header>h2{
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  font-size: 3rem;
+  gap: 1.5rem;
+    text-transform: capitalize;
+
+  }
+
+  .standout_categories{
+    display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+justify-content: center;
+justify-content: space-between;
+width: 100%;
+  height: 300px;
+    gap: 0.1rem;
+    margin-top: 2rem;
+  }
+
+  .dishes_category{
+    width: 200px;
+  }
+
+.dishes_category_img{
+display: flex;
+flex-direction: column;
+justify-items: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    margin-top: 1rem;
+    padding-left: 1.5rem;
+}
+
+.dish_container{
+   width: 250px;
+    aspect-ratio: 1/1;
+     background-color: white;
+    border-radius: 20px;
+   justify-items: center;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+}
+.dishes_category_text{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: -4rem;
+}
+.dishes_category_text>h6>span{
+padding-left: 7vmax;
+}
+
+
+/* 'testimonia' */
+.testimonia_container{
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  margin-top: 4rem;
+}
+
+.testimonia_shape{
+  background-color: var(--color-primary);
+  width: 250px;
+aspect-ratio: 1/1;
+  border-radius:100px 100px 45px 45px;
+  margin-top: 7rem;
+  position: relative;
+}
+
+.testimonia_img img{
+  position: absolute;
+  width: 210px;
+  height:350px;
+  top: -101px;
+  left: 29px;
+}
+
+.testimonials>h4{
+  text-transform: uppercase;
+  text-decoration: solid;
+color: var(--color-primary);
+font-size: 1rem;
+}
+
+.testimonials>h1{
+  text-transform: capitalize;
+  width: 50vw;
+}
+.testimonials>p{
+  width: 45vw;
+  gap: 2rem;
+}
+
+.Customer_images {
+  display: grid ;
+  grid-template-columns: 1fr 1fr 5fr;
+  background-color:transparent;
+  padding: none;
+  margin-top: 0.7rem;
+  margin-left: -15px;
+}
+
+
+.customer_shape{
+  background-color:yellow;
+  width: 50px;
+aspect-ratio: 1/1;
+  border-radius:100%;
+}
+
+.customer_shape2{
+  background-color: #bcb4b4;
+  width: 50px;
+aspect-ratio: 1/1;
+  border-radius:100%;
+}
+
+.customer_shape3{
+  background-color:rgb(235, 229, 229);
+  width: 50px;
+aspect-ratio: 1/1;
+  border-radius:100%;
+}
+.customer-image img{
+width: 50px;
+    aspect-ratio: 1/1;
+    border-radius: 100%;
+}
